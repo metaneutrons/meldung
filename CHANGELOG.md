@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.3](https://github.com/metaneutrons/meldung/compare/v0.4.2...v0.4.3) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** bump library/node from `01d566e` to `873f586` ([#87](https://github.com/metaneutrons/meldung/issues/87)) ([8525aab](https://github.com/metaneutrons/meldung/commit/8525aab5db53ce891e3f516b92e0048ffafe239b))
+* **deps:** bump the npm-minor-patch group with 10 updates ([#85](https://github.com/metaneutrons/meldung/issues/85)) ([916f597](https://github.com/metaneutrons/meldung/commit/916f597c0b40c1274441355ddcc2579d001bff7a))
+
 ## [0.4.2](https://github.com/metaneutrons/meldung/compare/v0.4.1...v0.4.2) (2026-11-25)
 
 
