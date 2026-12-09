@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.4.3](https://github.com/metaneutrons/meldung/compare/v0.4.2...v0.4.3) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#91](https://github.com/metaneutrons/meldung/issues/91)) ([b5473c3](https://github.com/metaneutrons/meldung/commit/b5473c30e760189b6b14b33bd3aebed0d9b04e08))
+* **deps:** bump library/node from `01d566e` to `873f586` ([#87](https://github.com/metaneutrons/meldung/issues/87)) ([8525aab](https://github.com/metaneutrons/meldung/commit/8525aab5db53ce891e3f516b92e0048ffafe239b))
+* **deps:** bump library/node from `873f586` to `f3690d9` ([#90](https://github.com/metaneutrons/meldung/issues/90)) ([648119d](https://github.com/metaneutrons/meldung/commit/648119de281e517fcb5142a40f183ca9abfd26fd))
+* **deps:** bump the github-actions-minor-patch group across 1 directory with 3 updates ([#88](https://github.com/metaneutrons/meldung/issues/88)) ([e8c237c](https://github.com/metaneutrons/meldung/commit/e8c237c31abbc6550cfc7e495c149977d0040ad0))
+* **deps:** bump the npm-minor-patch group with 10 updates ([#85](https://github.com/metaneutrons/meldung/issues/85)) ([916f597](https://github.com/metaneutrons/meldung/commit/916f597c0b40c1274441355ddcc2579d001bff7a))
+
 ## [0.4.2](https://github.com/metaneutrons/meldung/compare/v0.4.1...v0.4.2) (2026-11-25)
 
 
