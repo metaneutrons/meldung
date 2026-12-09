@@ -5,7 +5,7 @@
 # same bytes as on Docker Hub, but CI runners hit neither Docker Hub's
 # anonymous pull limit (HTTP 429, September 2026) nor the data limit that AWS
 # ECR Public applied to shared runner addresses from October 2026.
-FROM mirror.gcr.io/library/node:24-slim@sha256:873f586f3794f52281bd039bf02c048a0be08fde619338f9941bad1eb6b34530 AS base
+FROM mirror.gcr.io/library/node:24-slim@sha256:f3690d9da7fcdea20facb2f14f08cbd0f6e442164d8b4bae44f11e850597b48f AS base
 ENV NEXT_TELEMETRY_DISABLED=1
 
 FROM base AS builder
