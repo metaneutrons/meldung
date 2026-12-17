@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.4.4](https://github.com/metaneutrons/meldung/compare/v0.4.3...v0.4.4) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** bump framer-motion from 14.14.0 to 15.0.2 ([#94](https://github.com/metaneutrons/meldung/issues/94)) ([19c567d](https://github.com/metaneutrons/meldung/commit/19c567d5fdf7b36dd2aae838c087b4e6f924236f))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.2 in the github-actions-minor-patch group ([#92](https://github.com/metaneutrons/meldung/issues/92)) ([128bfc7](https://github.com/metaneutrons/meldung/commit/128bfc746d9e088d6effda4fd8cb3db4fd75fc46))
+* **deps:** bump library/node from `f3690d9` to `115c028` ([#95](https://github.com/metaneutrons/meldung/issues/95)) ([1c77983](https://github.com/metaneutrons/meldung/commit/1c77983199e294b8ecb8af83aa33e94dcfa739b7))
+* **deps:** bump vite from 8.3.5 to 8.4.4 ([#96](https://github.com/metaneutrons/meldung/issues/96)) ([dba596c](https://github.com/metaneutrons/meldung/commit/dba596c55d8e5f8471acbed13605803258cd2ede))
+* **deps:** override semver to patched releases for GHSA-rfgr-cjwv-66j6 ([#98](https://github.com/metaneutrons/meldung/issues/98)) ([edd67ad](https://github.com/metaneutrons/meldung/commit/edd67ad429b36681d9d6ddd46c70bc9ec36a8aa1))
+
 ## [0.4.3](https://github.com/metaneutrons/meldung/compare/v0.4.2...v0.4.3) (2026-12-09)
 
 
